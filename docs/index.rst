@@ -34,6 +34,12 @@ If you use VoigtFit, please cite the description paper on `arXiv (Krogager 2018)
 
 Recent updates
 --------------
+
+New in version 3.24
+  Updated oscillator strengths for PII transitions following `Cashman et al. 2024 <https://iopscience.iop.org/article/10.3847/1538-4357/ad6cce>`_
+  and for GeII 1237 following `Ritchey et al. 2018 <https://iopscience.iop.org/article/10.3847/1538-4365/aab71e/pdf>`_.
+  Note that the changes in PII for the 961 transition is almost a factor of 2 different!
+
 New in version 3.23
   New component grouping in velocity space. Use the command line tool ``vfit-group``, see the documentation
   under :ref:`examples`.
