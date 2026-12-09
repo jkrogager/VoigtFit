@@ -15,7 +15,7 @@ data = Table.read(datafile,
 data.remove_column('A')
 
 fname = os.path.join(root_path, 'static', 'Lodders2009.dat')
-Lodders2009 = np.loadtxt(fname, usecols=(1, 2), dtype=str)
+Lodders2009 = np.genfromtxt(fname, usecols=(1, 2), dtype=str, comments='#')
 
 photosphere = dict()
 meteorite = dict()
