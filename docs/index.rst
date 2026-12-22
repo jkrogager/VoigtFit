@@ -35,6 +35,9 @@ If you use VoigtFit, please cite the description paper on `arXiv (Krogager 2018)
 Recent updates
 --------------
 
+New in version 3.25
+  Now compatible with NumPy 2 thanks to `cgobat <https://github.com/cgobat>`_.
+
 New in version 3.24
   Updated oscillator strengths for PII transitions following `Cashman et al. 2024 <https://iopscience.iop.org/article/10.3847/1538-4357/ad6cce>`_
   and for GeII 1237 following `Ritchey et al. 2018 <https://iopscience.iop.org/article/10.3847/1538-4365/aab71e/pdf>`_.
