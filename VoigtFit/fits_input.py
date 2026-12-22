@@ -119,10 +119,10 @@ def get_spectrum_fits_table(tbdata):
         raise FormatError("Could not find all data columns in the table")
 
     mask = np.ones_like(data, dtype=bool)
-    if 'mask' in tbdata.names:
-        mask = tbdata[colname]
+    if "mask" in table_names:
+        mask = tbdata["mask"].astype(bool)
 
-    return wavelength.flatten(), data.flatten(), error.flatten(), mask
+    return wavelength.flatten(), data.flatten(), error.flatten(), mask.flatten()
 
 
 # Hack the doc-string of the function to input the variable names:
@@ -398,7 +398,7 @@ def load_fits_explicit(filename, specs, mask_type='inclusion'):
                     # Convert exclusion mask to an inclusion mask:
                     mask = ~mask
             else:
-                mask = np.ones(len(flux), dtype=bool)
+                mask = np.ones_like(flux, dtype=bool)
 
         else:
             try:

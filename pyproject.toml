@@ -20,8 +20,8 @@ dependencies = [
     "h5py>=2.1",
     "lmfit",
     "matplotlib",
-    "numpy<2",
-    "scipy",
+    "numpy",
+    "scipy>=1.6",
 ]
 
 [build-system]
