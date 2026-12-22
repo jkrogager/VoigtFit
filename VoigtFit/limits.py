@@ -1,5 +1,6 @@
 
 import numpy as np
+from scipy.integrate import trapezoid
 
 
 def get_ion_state(line):
@@ -139,7 +140,7 @@ def equivalent_width(wl, flux, err, *, aper, z_sys=0.):
     if nan_values.any():
         # Skip NaN values by removing them from the aperture:
         aper = aper & ~nan_values
-    W_rest = np.trapz(1. - flux[aper], wl[aper]) / (z_sys + 1)
+    W_rest = trapezoid(1. - flux[aper], wl[aper]) / (z_sys + 1)
     W_err = np.sqrt(np.nansum(err[aper]**2)) * np.mean(np.diff(wl)) / (z_sys + 1)
 
     return W_rest, W_err
